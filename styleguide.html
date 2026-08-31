@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>ITkasta UI primitives</title>
+    <link rel="stylesheet" href="./assets/styles.css">
+    <script src="./assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="wordmark" href="#">ITkasta</a>
+        <nav class="desktop-nav" aria-label="Primitive navigation">
+          <a href="#actions">Actions</a>
+          <a href="#media">Media</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <details class="mobile-nav">
+          <summary aria-label="Open navigation"><span class="menu-icon" aria-hidden="true"></span></summary>
+          <nav class="mobile-nav__panel" aria-label="Mobile primitive navigation">
+            <a href="#actions">Actions</a>
+            <a href="#media">Media</a>
+            <a href="#faq">FAQ</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="content" class="container page-shell showcase">
+      <section class="showcase__block">
+        <p class="overline">Typography</p>
+        <h1 class="display">Industrial safety, made visible</h1>
+        <p class="lead">A compact reference page for the reusable visual primitives used by the static landing.</p>
+      </section>
+      <section id="actions" class="showcase__block">
+        <p class="overline">Actions</p>
+        <div class="button-row">
+          <a class="button button--primary" href="#media">Primary action</a>
+          <a class="button button--secondary" href="#faq">Secondary action</a>
+          <a class="text-link" href="#faq">Text action →</a>
+        </div>
+      </section>
+      <section id="media" class="showcase__block">
+        <p class="overline">Media frame</p>
+        <div class="media-frame media-frame--hero">
+          <img src="./assets/images/hero.webp" width="1600" height="900" alt="Forklift pedestrian detection system preview">
+        </div>
+      </section>
+      <section class="showcase__block">
+        <p class="overline">Workflow</p>
+        <ol class="workflow">
+          <li class="workflow-step"><span class="step-label">Step 1</span><h3>Detect</h3><p>Identify a person inside the configured vehicle zone.</p></li>
+          <li class="workflow-step"><span class="step-label">Step 2</span><h3>Assess</h3><p>Evaluate distance and the developing approach.</p></li>
+        </ol>
+      </section>
+      <section id="faq" class="showcase__block">
+        <p class="overline">Disclosure</p>
+        <div class="faq-list">
+          <details class="faq-item"><summary>How does the system warn an operator?</summary><p>It can provide visual and audible warnings through the in-cab monitor.</p></details>
+          <details class="faq-item" open><summary>Can it support automatic stopping?</summary><p>An alarm output may support stop-system integration where the vehicle control circuit allows a safe implementation.</p></details>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

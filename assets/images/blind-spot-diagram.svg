@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="bsd-title bsd-desc">
+  <title id="bsd-title">Forklift blind-spot detection zones</title>
+  <desc id="bsd-desc">Top view of a forklift with warning and critical zones and a detected pedestrian behind the vehicle.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#f3f7fc" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="vehicle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#132842"/>
+      <stop offset="1" stop-color="#0b192b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="#0b192b"/>
+  <rect width="1200" height="520" rx="22" fill="url(#grid)"/>
+
+  <ellipse cx="278" cy="260" rx="220" ry="178" fill="#f5a623" fill-opacity="0.09" stroke="#f5a623" stroke-width="3" stroke-dasharray="8 12"/>
+  <ellipse cx="320" cy="260" rx="158" ry="126" fill="#f43f5e" fill-opacity="0.18" stroke="#f43f5e" stroke-width="4" stroke-dasharray="12 10"/>
+  <ellipse cx="914" cy="260" rx="220" ry="164" fill="#f5a623" fill-opacity="0.07" stroke="#f5a623" stroke-opacity="0.8" stroke-width="3" stroke-dasharray="8 12"/>
+
+  <path d="M455 178 312 150 M455 342 312 370" fill="none" stroke="#4f8cff" stroke-opacity="0.7" stroke-width="3" stroke-dasharray="7 9"/>
+  <path d="M744 185 1002 135 M744 335 1002 385" fill="none" stroke="#4f8cff" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="7 9"/>
+
+  <g>
+    <rect x="456" y="142" width="290" height="236" rx="28" fill="url(#vehicle)" stroke="#4f8cff" stroke-width="5"/>
+    <rect x="500" y="182" width="162" height="156" rx="18" fill="none" stroke="#79a7ff" stroke-opacity="0.62" stroke-width="3"/>
+    <rect x="478" y="112" width="58" height="42" rx="13" fill="#132842" stroke="#4f8cff" stroke-width="4"/>
+    <rect x="666" y="112" width="58" height="42" rx="13" fill="#132842" stroke="#4f8cff" stroke-width="4"/>
+    <rect x="478" y="366" width="58" height="42" rx="13" fill="#132842" stroke="#4f8cff" stroke-width="4"/>
+    <rect x="666" y="366" width="58" height="42" rx="13" fill="#132842" stroke="#4f8cff" stroke-width="4"/>
+    <rect x="746" y="174" width="52" height="172" rx="10" fill="#132842" stroke="#79a7ff" stroke-width="4"/>
+    <rect x="798" y="190" width="142" height="18" rx="7" fill="#79a7ff"/>
+    <rect x="798" y="312" width="142" height="18" rx="7" fill="#79a7ff"/>
+    <circle cx="454" cy="260" r="12" fill="#4f8cff"/>
+    <circle cx="746" cy="260" r="10" fill="#79a7ff"/>
+  </g>
+
+  <g fill="#f3f7fc">
+    <circle cx="286" cy="226" r="17"/>
+    <rect x="267" y="247" width="38" height="76" rx="18"/>
+    <rect x="247" y="255" width="12" height="55" rx="6" transform="rotate(9 247 255)"/>
+    <rect x="313" y="255" width="12" height="55" rx="6" transform="rotate(-9 313 255)"/>
+    <rect x="270" y="310" width="13" height="61" rx="7" transform="rotate(7 270 310)"/>
+    <rect x="290" y="310" width="13" height="61" rx="7" transform="rotate(-7 290 310)"/>
+  </g>
+  <rect x="232" y="193" width="108" height="194" rx="14" fill="none" stroke="#4f8cff" stroke-width="5"/>
+  <path d="M232 218v-25h25 M315 193h25v25 M232 362v25h25 M315 387h25v-25" fill="none" stroke="#79a7ff" stroke-width="8" stroke-linecap="round"/>
+</svg>
