@@ -124,7 +124,7 @@
           <ul class="lang-switch lang-switch--desktop" aria-label="Language">
             <li><a href="/" aria-current="page" hreflang="en">EN</a></li><li><a href="/de/" hreflang="de" lang="de">DE</a></li><li><a href="/fr/" hreflang="fr" lang="fr">FR</a></li>
           </ul>
-          <a class="button button--primary button--small header-demo" href="mailto:info@itkasta.com?subject=AI%20forklift%20camera%20demo%20request">Request a demo</a>
+          <a class="button button--primary button--small header-demo" href="#contact">Request a demo</a>
           <details class="mobile-nav">
             <summary aria-label="Open navigation"><span class="menu-icon" aria-hidden="true"></span></summary>
             <div class="mobile-nav__panel">
@@ -148,7 +148,7 @@
             <h1 class="display">Forklift pedestrian detection that acts before contact</h1>
             <p class="lead">An AI camera watches the danger zones around your forklifts, warns the operator and supports automatic stopping before contact with a pedestrian — without wearable tags.</p>
             <div class="button-row">
-              <a class="button button--primary" href="mailto:info@itkasta.com?subject=AI%20forklift%20camera%20demo%20request">Request a demo</a>
+              <a class="button button--primary" href="#contact">Request a demo</a>
               <a class="button button--secondary" href="#system">See how it works</a>
             </div>
           </div>
@@ -288,15 +288,32 @@
         </div>
       </section>
 
-      <section class="section section--compact"><div class="container final-panel">
-        <div><p class="overline">Start with the critical route</p><h2 class="section-title">Map the blind spot before choosing the hardware</h2></div>
-        <div class="final-panel__aside"><p class="section-copy">Vehicle geometry, pedestrian flow and the required operator response determine the camera layout. Share the route and vehicle type to start a technical discussion.</p><a class="button button--secondary" href="mailto:info@itkasta.com?subject=AI%20forklift%20camera%20demo%20request">Request a demo</a></div>
-      </div></section>
+      <section id="contact" class="section section--compact">
+        <div class="container final-panel contact-panel">
+          <div class="contact-panel__copy"><p class="overline">Start with the critical route</p><h2 class="section-title">Tell us where the blind spot occurs</h2><p class="section-copy">Share the vehicle type, operating area and safety challenge. We will use the details to prepare a focused technical discussion about camera coverage, warnings and optional stop integration.</p></div>
+          <form class="lead-form" action="https://formspree.io/f/xyeypeab" method="POST" data-lead-form data-success-message="Thank you. We received your request and will reply by email." data-error-message="The request could not be sent. Please try again." data-rate-limit-message="Too many requests were sent. Please wait and try again.">
+            <input type="hidden" name="_subject" value="New ITkasta.com demo request — EN">
+            <input type="hidden" name="locale" value="en">
+            <input type="hidden" name="source" value="itkasta.com AI camera landing">
+            <div class="form-honeypot" aria-hidden="true"><label for="website-en">Website</label><input id="website-en" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+            <div class="lead-form__grid">
+              <label class="form-field" for="contact-name-en"><span>Name</span><input id="contact-name-en" name="name" type="text" autocomplete="name" required></label>
+              <label class="form-field" for="contact-company-en"><span>Company</span><input id="contact-company-en" name="company" type="text" autocomplete="organization" required></label>
+              <label class="form-field form-field--wide" for="contact-email-en"><span>Work email</span><input id="contact-email-en" name="email" type="email" autocomplete="email" inputmode="email" required></label>
+              <label class="form-field form-field--wide" for="contact-message-en"><span>Vehicle or safety challenge</span><textarea id="contact-message-en" name="message" rows="4"></textarea></label>
+            </div>
+            <label class="form-consent" for="contact-consent-en"><input id="contact-consent-en" name="privacy-consent" type="checkbox" value="accepted" required><span>I have read the <a href="./privacy/">privacy notice</a> and agree that ITkasta may use these details to respond to my enquiry.</span></label>
+            <button class="button button--primary lead-form__submit" type="submit" data-submit-button data-idle-label="Request a demo" data-loading-label="Sending…" data-success-label="Request sent" data-error-label="Try again"><span data-submit-label>Request a demo</span></button>
+            <p class="lead-form__status" data-form-status role="status" aria-live="polite"></p>
+            <noscript><p class="lead-form__note">After submitting, Formspree will open a confirmation page.</p></noscript>
+          </form>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
       <div class="container site-footer__inner">
-        <div><a class="wordmark" href="./">ITkasta</a><p>AI pedestrian detection and collision avoidance systems for forklifts and industrial vehicles.</p><a class="footer-email" href="mailto:info@itkasta.com?subject=AI%20forklift%20camera%20demo%20request">info@itkasta.com</a></div>
+        <div><a class="wordmark" href="./">ITkasta</a><p>AI pedestrian detection and collision avoidance systems for forklifts and industrial vehicles.</p><a class="footer-email" href="#contact">Send an enquiry</a></div>
         <div class="site-footer__nav">
           <nav class="footer-links" aria-label="Footer navigation"><a href="#system">How it works</a><a href="#applications">Applications</a><a href="#deployment">Deployment</a><a href="#questions">FAQ</a><a href="./privacy/">Privacy</a></nav>
           <ul class="lang-switch lang-switch--footer" aria-label="Language"><li><a href="/" aria-current="page" hreflang="en">EN</a></li><li><a href="/de/" hreflang="de" lang="de">DE</a></li><li><a href="/fr/" hreflang="fr" lang="fr">FR</a></li></ul>

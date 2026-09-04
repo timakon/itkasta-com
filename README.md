@@ -1,6 +1,6 @@
 # ITkasta.com static landing
 
-Static international landing for the ITkasta AI pedestrian-detection camera. English is served from `/`, German from `/de/` and French from `/fr/`. The project has no build step, database, CMS, analytics or form backend.
+Static international landing for the ITkasta AI pedestrian-detection camera. English is served from `/`, German from `/de/` and French from `/fr/`. The project has no build step, database, CMS or analytics. Enquiries are handled by Formspree.
 
 ## Local preview
 
@@ -67,6 +67,8 @@ After `https://itkasta.com/` is live:
 - Language switches appear in the desktop header, mobile menu and footer.
 - The privacy page remains English and is labelled accordingly from DE and FR.
 
-## Before adding a form
+## Lead form
 
-The current CTA uses `mailto:info@itkasta.com`. Choose a form service first, then add the form handler, success state, spam protection and update `privacy/index.html` before collecting personal data.
+All three locale forms post to Formspree form `xyeypeab`. The forms work without JavaScript; `assets/site.js` adds inline loading, success and error states when JavaScript is available. The endpoint is public configuration, while recipient addresses and submissions remain in the Formspree account.
+
+Before promoting the site, set Formspree's **Restrict to Domain** option to `itkasta.com` and send one manual test enquiry to confirm the configured recipient receives it.

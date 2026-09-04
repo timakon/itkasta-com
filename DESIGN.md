@@ -26,6 +26,8 @@ An industrial safety control surface: calm, technical and credible rather than f
 | Accent / light | `--accent-light` | `#79a7ff` | Overlines and links |
 | Accent / hover | `--accent-hover` | `#73a3ff` | Hover state |
 | Focus / ring | `--focus-ring` | `#a8c7ff` | Keyboard focus |
+| Status / success | `--status-success` | `#62d6a8` | Confirmed form submission |
+| Status / error | `--status-error` | `#ff9a9a` | Form submission failure |
 
 Accent is reserved for interactive elements, section overlines and the risk-detection story. New colors must be defined here before use.
 
@@ -69,7 +71,7 @@ Base unit: 4px.
 - Gutters: 20px mobile, 32px tablet and desktop.
 - Breakpoints: 768px and 1024px for content; the full desktop header appears from 1100px to keep translated navigation from overflowing.
 - Major sections use generous vertical rhythm and alternate open split layouts rather than nested cards.
-- Shared controls use `--control-menu`, `--control-button` and `--control-disclosure`; desktop section rhythm uses `--section-space-desktop`.
+- Shared controls use `--control-menu`, `--control-button`, `--control-disclosure` and `--control-textarea`; desktop section rhythm uses `--section-space-desktop`.
 
 ## 5. Components
 
@@ -124,7 +126,15 @@ Base unit: 4px.
 ### Final information panel
 
 - **Structure**: overline, concise heading, explanatory text and internal page action.
-- **Accessibility**: no fake form or unavailable contact channel.
+- **Accessibility**: every contact action targets the lead form; no unavailable contact channel is presented.
+
+### Lead form
+
+- **Structure**: name, company, work email and project context fields; explicit privacy consent; locale/source metadata; Formspree `_gotcha` honeypot.
+- **States**: idle, submitting, success and error. The submit label changes in place, the button is disabled while busy, and an `aria-live` status explains the outcome.
+- **Fallback**: native `POST` action remains usable without JavaScript; JavaScript only adds inline progress and response handling.
+- **Accessibility**: visible labels, native required/email validation, autocomplete hints, keyboard focus, persistent consent copy and a privacy link. DE/FR identify the current English-only privacy notice.
+- **Responsive layout**: one column on mobile; paired fields and a split copy/form panel from tablet/desktop where space permits.
 
 ### Footer
 
@@ -137,6 +147,7 @@ Base unit: 4px.
 |---|---:|---|---|
 | Micro | 140ms | ease-out | Button hover and press |
 | Standard | 240ms | ease-in-out | Header color changes |
+| Async state | 140ms | ease-out | Submit label and status color changes |
 
 Only `transform`, `opacity`, color and background-color may transition. `prefers-reduced-motion` disables smooth scrolling and transitions.
 
@@ -165,4 +176,4 @@ Strategy: mixed tonal shift with a single subtle border. No card shadows. Depth 
 
 | Item | Location | Why accepted | Owner / Exit |
 |---|---|---|---|
-| No lead form | Calls to action | GitHub Pages has no backend and the owner explicitly chose mailto for this release. | Add a form only after a processor and privacy flow are selected. |
+| Privacy notice is English-only | DE/FR lead form consent | Localized legal pages were explicitly deferred; the language is disclosed beside each link. | Add localized privacy pages before jurisdiction-specific campaigns. |
