@@ -141,6 +141,20 @@ Base unit: 4px.
 - **Structure**: brand statement, visible email link, locale switch and links to page sections plus privacy.
 - **States**: hover and focus-visible on links.
 
+### Insights index
+
+- **Structure**: an editorial introduction followed by a real article preview with image, title, summary, publication date and reading time.
+- **Layout**: the preview uses an image-and-copy split on desktop and a single reading column on mobile.
+- **Accessibility**: the article title is the link target; supporting metadata is plain text and never the only way to identify the article.
+
+### Editorial article
+
+- **Structure**: breadcrumb, answer-first header, publication metadata, lead image, optional table of contents, long-form body, sources and a contextual enquiry panel.
+- **Typography**: body measure is capped at 72 characters; headings use the existing display scale and supporting copy uses the existing muted hierarchy.
+- **Media**: diagrams and product renders remain inside the existing media-frame treatment with functional captions below the image.
+- **Responsive layout**: the table of contents is sticky beside the article at desktop widths and becomes an inline navigation block below 1024px.
+- **Accessibility**: headings form a sequential outline, the table of contents links to every major section, external sources have descriptive labels, and no meaning depends on colour or imagery.
+
 ## 6. Motion & Interaction
 
 | Type | Duration | Easing | Usage |

@@ -15,6 +15,8 @@ Check the localized routes as well:
 ```text
 http://127.0.0.1:4173/de/
 http://127.0.0.1:4173/fr/
+http://127.0.0.1:4173/insights/
+http://127.0.0.1:4173/insights/how-ai-pedestrian-detection-cameras-work/
 ```
 
 The three pages share the same CSS, fonts, images and video. Locale HTML uses relative `../assets/` paths so it works both locally and on GitHub Pages.
@@ -62,10 +64,16 @@ After `https://itkasta.com/` is live:
 ## International SEO
 
 - Canonical and reciprocal `hreflang` links are declared on every locale page.
-- `sitemap.xml` lists the three locale URLs and the English privacy page.
-- Each locale includes localized WebPage, Product, VideoObject and FAQPage structured data under the shared ITkasta organization.
+- `sitemap.xml` lists the three locale URLs, the English privacy page, the Insights index and every published article.
+- Each locale includes localized WebPage, Service, VideoObject and FAQPage structured data under the shared ITkasta organization.
 - Language switches appear in the desktop header, mobile menu and footer.
 - The privacy page remains English and is labelled accordingly from DE and FR.
+
+## Insights publishing
+
+English articles live under `/insights/<slug>/`. Each article includes a canonical URL, Article or BlogPosting JSON-LD, a visible publication date, descriptive media, internal links and source links for factual safety guidance. Add every published URL to both the Insights index and `sitemap.xml`, then verify it locally before pushing.
+
+The first guide is available at `/insights/how-ai-pedestrian-detection-cameras-work/`. German and French article translations are not published until they contain complete, professionally reviewed copy; locale landing pages link to the English Insights index explicitly.
 
 ## Lead form
 
