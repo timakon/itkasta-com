@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Detección de peatones para carretillas elevadoras | ITkasta</title>
+<meta content="Cámara de IA para detectar peatones alrededor de carretillas elevadoras: alerta al operador y admite parada automática opcional. Sin etiquetas, reequipable, IP69K." name="description"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="#07111f" name="theme-color"/>
+<link href="https://itkasta.com/es/" rel="canonical"/><link href="https://itkasta.com/" hreflang="en" rel="alternate"/><link href="https://itkasta.com/de/" hreflang="de" rel="alternate"/><link href="https://itkasta.com/fr/" hreflang="fr" rel="alternate"/><link href="https://itkasta.com/es/" hreflang="es" rel="alternate"/><link href="https://itkasta.com/it/" hreflang="it" rel="alternate"/><link href="https://itkasta.com/pl/" hreflang="pl" rel="alternate"/><link href="https://itkasta.com/nl/" hreflang="nl" rel="alternate"/><link href="https://itkasta.com/pt/" hreflang="pt" rel="alternate"/><link href="https://itkasta.com/" hreflang="x-default" rel="alternate"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="font" crossorigin="" href="/assets/fonts/inter-tight-latin-600-normal.woff2" rel="preload" type="font/woff2"/>
+<link as="image" fetchpriority="high" href="/assets/images/hero.webp" imagesizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(100vw - 64px), 50vw" imagesrcset="/assets/images/hero-720.webp 720w, /assets/images/hero.webp 1922w" rel="preload" type="image/webp"/>
+<link href="/assets/styles.css" rel="stylesheet"/>
+<script defer="" src="/assets/site.js"></script>
+<meta content="website" property="og:type"/>
+<meta content="ITkasta" property="og:site_name"/>
+<meta content="es_ES" property="og:locale"/><meta content="pt_PT" property="og:locale:alternate"/><meta content="nl_NL" property="og:locale:alternate"/><meta content="pl_PL" property="og:locale:alternate"/><meta content="it_IT" property="og:locale:alternate"/><meta content="fr_FR" property="og:locale:alternate"/><meta content="de_DE" property="og:locale:alternate"/><meta content="en_US" property="og:locale:alternate"/>
+<meta content="Detección de peatones para carretillas elevadoras | ITkasta" property="og:title"/>
+<meta content="Cámara de IA para detectar peatones alrededor de carretillas elevadoras: alerta al operador y admite parada automática opcional. Sin etiquetas, reequipable, IP69K." property="og:description"/>
+<meta content="https://itkasta.com/es/" property="og:url"/>
+<meta content="https://itkasta.com/assets/images/og-image.webp" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Forklift pedestrian detection system in a warehouse" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Detección de peatones para carretillas elevadoras | ITkasta" name="twitter:title"/>
+<meta content="Cámara de IA para detectar peatones alrededor de carretillas elevadoras: alerta al operador y admite parada automática opcional. Sin etiquetas, reequipable, IP69K." name="twitter:description"/>
+<meta content="https://itkasta.com/assets/images/og-image.webp" name="twitter:image"/>
+<meta content="Forklift pedestrian detection system in a warehouse" name="twitter:image:alt"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://itkasta.com/#organization",
+      "name": "ITkasta",
+      "url": "https://itkasta.com/es/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://itkasta.com/#website",
+      "url": "https://itkasta.com/es/",
+      "name": "ITkasta",
+      "publisher": {
+        "@id": "https://itkasta.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://itkasta.com/es/#webpage",
+      "url": "https://itkasta.com/es/",
+      "name": "Detección de peatones y prevención de colisiones con carretillas elevadoras | ITkasta",
+      "description": "Cámara de detección de peatones con IA para carretillas elevadoras: advertencias del operador y parada automática opcional antes del contacto. Sin etiqueta, adaptación, IP69K.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://itkasta.com/#website"
+      },
+      "about": {
+        "@id": "https://itkasta.com/es/#ai-camera"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://itkasta.com/es/#primary-image"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://itkasta.com/es/#primary-image",
+      "url": "https://itkasta.com/assets/images/hero.webp",
+      "width": 1922,
+      "height": 930
+    },
+    {
+      "@type": "Service",
+      "@id": "https://itkasta.com/es/#ai-camera",
+      "name": "ITkasta Cámara de detección de peatones con IA para carretillas elevadoras",
+      "description": "Cámara de detección de peatones con IA para carretillas elevadoras: advertencias del operador y parada automática opcional antes del contacto. Sin etiqueta, adaptación, IP69K.",
+      "image": "https://itkasta.com/assets/images/hero.webp",
+      "url": "https://itkasta.com/es/",
+      "serviceType": "Suministro e integración del sistema de detección de peatones en carretillas elevadoras",
+      "provider": {
+        "@id": "https://itkasta.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://itkasta.com/es/#webpage"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://itkasta.com/es/#auto-stop-demo",
+      "name": "Detección de peatones con IA: demostración automática de parada de carretilla elevadora",
+      "description": "La cámara de IA detecta a un peatón en el camino de la carretilla elevadora y activa la señal de parada antes del contacto.",
+      "thumbnailUrl": "https://itkasta.com/assets/images/video-thumb.jpg",
+      "uploadDate": "2026-08-31",
+      "duration": "PT26S",
+      "contentUrl": "https://itkasta.com/assets/video/auto-stop-demo.mp4",
+      "inLanguage": "es",
+      "isFamilyFriendly": true
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://itkasta.com/es/#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es solo una cámara trasera?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La cámara detecta peatones dentro de zonas de riesgo configuradas y puede proporcionar advertencias visuales y sonoras al operador. Una salida de alarma también puede soportar la lógica de seguridad del vehículo cuando es posible una integración segura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El sistema es solo para carretillas elevadoras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El mismo enfoque puede adaptarse a otros vehículos de almacén e industriales con riesgo de punto ciego o tráfico mixto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puede soportar detención automática?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El sistema puede proporcionar una salida de alarma para la integración del sistema de parada. La implementación final depende del circuito de control del vehículo y de una evaluación de ingeniería segura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El peatón necesita llevar una placa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No se requiere ninguna etiqueta portátil para la detección visual de peatones. La cámara analiza la escena alrededor del vehículo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puede funcionar el hardware en entornos hostiles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El hardware disponible para cámaras industriales incluye opciones con certificación IP69K. La carcasa final y la instalación se seleccionan para el entorno operativo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia esto de los sistemas RFID o de etiquetas UWB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los sistemas basados en etiquetas solo detectan a las personas que llevan una etiqueta. La cámara de IA detecta visualmente a cualquier persona dentro de las zonas de riesgo configuradas, por lo que visitantes, contratistas y personal desconocido también están protegidos — y no hay baterías de etiquetas que gestionar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿A qué vehículos se puede instalar el sistema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las carretillas elevadoras, bogies de alcance y vehículos similares de almacén son el caso de uso principal. El mismo hardware puede adaptarse a otros vehículos industriales con riesgo de punto ciego tras una evaluación de ingeniería."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sustituye las normas de segregación peatonal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Complementa las prácticas de seguridad en el transporte en el lugar de trabajo, como las directrices HSE en el Reino Unido y las normas de OSHA en EE. UU. La segregación física, la formación y el enrutamiento del tráfico siguen siendo los principales; La detección cubre el riesgo residual en tráfico mixto."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Saltar al contenido</a>
+<header class="site-header">
+<div class="container site-header__inner">
+<a aria-label="ITkasta hogar" class="wordmark" href="/es/">ITkasta</a>
+<nav aria-label="Navegación principal" class="desktop-nav">
+<a href="#system">Cómo funciona</a><a href="#risk-zones">Zonas de seguridad</a><a href="#applications">Aplicaciones</a><a href="#deployment">Instalación</a><a href="/es/insights/">Guías</a>
+</nav>
+<div class="header-actions">
+<details class="lang-menu"><summary aria-label="Elegir idioma"><span>ES</span><span aria-hidden="true" class="lang-menu__chevron"></span></summary><ul aria-label="Idioma" class="lang-menu__panel"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a aria-current="page" href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li></ul></details>
+<a class="button button--primary button--small header-demo" href="#contact">Solicita una demo</a>
+<details class="mobile-nav">
+<summary aria-label="Navegación abierta"><span aria-hidden="true" class="menu-icon"></span></summary>
+<div class="mobile-nav__panel">
+<nav aria-label="Navegación móvil" class="mobile-nav__links">
+<a href="#system">Cómo funciona</a><a href="#risk-zones">Zonas de seguridad</a><a href="#applications">Aplicaciones</a><a href="#deployment">Instalación</a><a href="/es/insights/">Guías</a>
+</nav>
+<ul aria-label="Idioma" class="lang-switch lang-switch--mobile"><li><a href="/" hreflang="en" lang="en">EN</a></li><li><a href="/de/" hreflang="de" lang="de">DE</a></li><li><a href="/fr/" hreflang="fr" lang="fr">FR</a></li><li><a aria-current="page" href="/es/" hreflang="es" lang="es">ES</a></li><li><a href="/it/" hreflang="it" lang="it">IT</a></li><li><a href="/pl/" hreflang="pl" lang="pl">PL</a></li><li><a href="/nl/" hreflang="nl" lang="nl">NL</a></li><li><a href="/pt/" hreflang="pt" lang="pt">PT</a></li></ul>
+</div>
+</details>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="hero">
+<div class="container hero__grid">
+<div class="hero__copy">
+<p class="overline">Cámara de detección de peatones y prevención de colisiones con IA para vehículos industriales</p>
+<h1 class="display">Detección de peatones en carretilla elevadora que actúa antes del contacto</h1>
+<p class="lead">Una cámara de IA vigila las zonas de peligro alrededor de tus carretillas elevadoras, avisa al operador y permite la detención automática antes de que un peatón toque — sin etiquetas portátiles.</p>
+<div class="button-row">
+<a class="button button--primary" href="#contact">Solicita una demo</a>
+<a class="button button--secondary" href="#system">Mira cómo funciona</a>
+</div>
+</div>
+<div class="media-frame media-frame--hero">
+<img alt="Cámara de IA de carretilla elevadora detectando a un peatón en una zona de peligro de un almacén" fetchpriority="high" height="930" sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(100vw - 64px), 50vw" src="/assets/images/hero.webp" srcset="/assets/images/hero-720.webp 720w, /assets/images/hero.webp 1922w" width="1922"/>
+</div>
+</div>
+</section>
+<section aria-label="Capacidades del sistema" class="proof-band">
+<div class="container proof-grid">
+<article class="proof-item"><h2>Detección de peatones por IA</h2><p>Identifica a las personas dentro de zonas de peligro configuradas para vehículos sin etiquetas portátiles.</p></article>
+<article class="proof-item"><h2>Advertencia al operador</h2><p>Proporciona alertas visuales y sonoras claras cuando se desarrolla un enfoque crítico.</p></article>
+<article class="proof-item"><h2>Parada automática opcional</h2><p>Puede soportar la parada del vehículo cuando el circuito de control permite una integración segura.</p></article>
+</div>
+</section>
+<section class="section" id="system">
+<div class="container split">
+<div class="split__media">
+<div class="media-frame media-frame--evidence">
+<video aria-label="Demostración de tope automático de carretilla elevadora" controls="" muted="" playsinline="" poster="/assets/images/video-thumb.jpg" preload="none"><source src="/assets/video/auto-stop-demo.mp4" type="video/mp4"/>Tu navegador no soporta vídeo incrustado.</video>
+</div>
+<p class="media-caption">Demostración automática de parada: la cámara de IA detecta a un peatón en el camino de la carretilla elevadora y activa la señal de parada antes del contacto.</p>
+</div>
+<div>
+<p class="overline">De la detección a la acción</p>
+<h2 class="section-title">Prevención de colisiones en ángulos ciegos y tráfico mixto</h2>
+<p class="section-copy">La cámara analiza a las personas en la trayectoria del vehículo, separa las zonas de advertencia y emite una alarma cuando cambia el nivel de riesgo.</p>
+<ol class="workflow">
+<li class="workflow-step"><span class="step-label">Paso 1</span><h3>Detectar</h3><p>Identifica a las personas alrededor de la zona de movimiento de vehículos.</p></li>
+<li class="workflow-step"><span class="step-label">Paso 2</span><h3>Evaluar</h3><p>Analizar la distancia y la trayectoria en desarrollo.</p></li>
+<li class="workflow-step"><span class="step-label">Paso 3</span><h3>Avisar</h3><p>Activa alertas visuales y auditivas escalantes del operador.</p></li>
+<li class="workflow-step"><span class="step-label">Paso 4</span><h3>Actuar</h3><p>Proporciona una alarma de salida para la lógica de seguridad aprobada del vehículo.</p></li>
+</ol>
+</div>
+</div>
+</section>
+<section class="section" id="how-it-sees">
+<div class="container">
+<p class="overline">Detección en acción</p>
+<h2 class="section-title">Cómo la cámara de IA ve una zona de peligro — antes y después</h2>
+<p class="section-copy">Sin ser detectado, el operador descubre a la persona en el último momento. Con zonas de alerta y parada calibradas, la misma situación produce una alerta creciente — y, cuando está integrada, una señal de alto.</p>
+<div class="media-frame media-frame--diagram"><img alt="Antes y después: carretilla elevadora acercándose a un peatón sin advertencias frente a detección por IA con zonas de advertencia y parada automática" decoding="async" height="552" loading="lazy" src="/assets/images/install-scheme.webp" width="1202"/></div>
+</div>
+</section>
+<section class="section" id="risk-zones">
+<div class="container split split--reverse">
+<div class="split__media media-stack">
+<div class="media-frame media-frame--evidence"><img alt="Cobertura de detección de peatones en carretillas elevadoras alrededor de un vehículo industrial" decoding="async" height="1412" loading="lazy" src="/assets/images/danger-zone.webp" width="1600"/></div>
+<div class="media-frame media-frame--diagram"><img alt="Zonas de detección de ángulo ciego en carretillas elevadoras con un peatón detectado detrás del vehículo" decoding="async" height="520" loading="lazy" src="/assets/images/blind-spot-diagram.svg" width="1200"/></div>
+<p class="media-caption">Área discontinua roja — zona crítica (parada de la salida) · Área de discontinuidad ámbar — zona de alerta temprana · Marco azul — peatón detectado</p>
+</div>
+<div>
+<p class="overline">Detección de puntos ciegos y zonas de alerta</p>
+<h2 class="section-title">El sistema observa lo que el operador no puede</h2>
+<div class="feature-list">
+<article class="feature"><h3>Detección de peatones en tiempo real</h3><p>Detecta a una persona en zonas cercanas al peligro, incluyendo posiciones corporales no ideales y escenarios de maniobras complejos.</p></article>
+<article class="feature"><h3>Aviso audible y salida de alarma</h3><p>Proporciona flujo de advertencia creciente y soporta la integración con lógica externa de alarmas o bloqueo.</p></article>
+<article class="feature"><h3>Integración de sistema de paradas</h3><p>Cuando el riesgo de trayectoria se vuelve crítico, una alarma puede soportar una acción de parada en lugar de una respuesta solo de advertencia.</p></article>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="vs-tags">
+<div class="container">
+<p class="overline">Sin etiqueta por diseño</p>
+<h2 class="section-title">Detección de IA sin etiquetas frente a sistemas RFID y UWB</h2>
+<p class="section-copy">Los sistemas de proximidad basados en etiquetas solo ven a las personas que llevan una etiqueta. La detección de IA basada en cámaras es visual: nada que se deba poner, repartir, cargar o reemplazar.</p>
+<div aria-label="Comparación entre sistemas basados en etiquetas y la cámara de IA ITkasta. Desplázate horizontalmente para ver todas las columnas." class="table-scroll" role="region" tabindex="0">
+<table class="compare-table">
+<thead><tr><th scope="col">Aspecto</th><th scope="col">Sistemas basados en etiquetas (RFID / UWB)</th><th scope="col">ITkasta cámara de IA</th></tr></thead>
+<tbody>
+<tr><th scope="row">Lo que lleva puesto el peatón</th><td>Una etiqueta o insignia para llevar</td><td>Nada — la detección es visual</td></tr>
+<tr><th scope="row">Quién está protegido</th><td>Solo personas con placa</td><td>Cualquiera que la cámara vea en la zona, incluidos visitantes y contratistas</td></tr>
+<tr><th scope="row">Cómo escala</th><td>Los costes suelen aumentar con el número de personas etiquetadas</td><td>Escala con la flota de vehículos, no con el número de empleados</td></tr>
+<tr><th scope="row">Mantenimiento diario</th><td>Baterías de etiquetas, pérdida y distribución</td><td>No hay placas para emitir, cobrar o recoger</td></tr>
+<tr><th scope="row">Lógica de alerta</th><td>Proximidad entre la etiqueta y el vehículo</td><td>Persona detectada dentro de zonas de riesgo calibradas</td></tr>
+</tbody>
+</table>
+</div>
+<p aria-hidden="true" class="table-scroll-hint">Desliza o desplaza para comparar todas las columnas →</p>
+</div>
+</section>
+<section class="section" id="applications">
+<div class="container">
+<p class="overline">Aplicaciones</p><h2 class="section-title">Donde la detección peatonal en carretillas elevadoras da frutos</h2>
+<div class="proof-grid proof-grid--applications">
+<article class="proof-item"><h3>Almacenes y logística</h3><p>Pasillos de estantería, zonas de muelle y pasarelas compartidas donde carretillas elevadoras y personas trabajan en el mismo espacio.</p></article>
+<article class="proof-item"><h3>Plantas de fabricación</h3><p>Las zonas de entrega y los feeds de producción donde el tráfico de visitantes y contratistas es difícil de controlar.</p></article>
+<article class="proof-item"><h3>Puertos y terminales</h3><p>Tráfico mixto de maquinaria pesada y personas, especialmente en los turnos.</p></article>
+<article class="proof-item"><h3>Canteras y maquinaria pesada</h3><p>Los puntos ciegos alrededor de las cargadoras y volquetes son mayores; Las zonas de cámara se adaptan a la máquina.</p></article>
+<article class="proof-item"><h3>Reciclaje y chatarra</h3><p>Mezcla constante de peatones y vehículos en condiciones exteriores difíciles.</p></article>
+</div>
+</div>
+</section>
+<section class="section" id="deployment">
+<div class="container">
+<p class="overline">Instalación</p><h2 class="section-title">Equipe las carretillas elevadoras que ya operan en sus instalaciones</h2>
+<p class="section-copy">Empieza en una dirección crítica o amplía la cobertura en los puntos ciegos traseros, laterales y delanteros. La disposición final depende del vehículo y del proceso operativo.</p>
+<div class="deployment-grid">
+<div class="media-frame media-frame--product"><img alt="ITkasta unidad de cámara de detección peatonal con IA para vehículos industriales" decoding="async" height="553" loading="lazy" src="/assets/images/device-render.webp" width="700"/></div>
+<div class="deployment-features">
+<article class="feature"><h3>De 1 a 4 cámaras</h3><p>Cubre una dirección crítica o varios puntos ciegos de vehículos.</p></article>
+<article class="feature"><h3>Alertas visuales y auditivas</h3><p>Da al operador una advertencia clara sin etiquetas adicionales para llevar puesto.</p></article>
+<article class="feature"><h3>Instalación industrial</h3><p>Selecciona las posiciones de las cámaras, monitorea la ubicación y el cableado de cada vehículo.</p></article>
+<article class="feature"><h3>Integración liderada por ingeniería</h3><p>Conecta la lógica de alarma o parada solo después de evaluar el circuito del vehículo y los riesgos operativos.</p></article>
+<article class="feature"><h3>Hardware de entorno hostile</h3><p>Hay opciones de cámara con certificación IP69K disponibles para lavado y polvo exterior; Se seleccionan recintos por sitio.</p></article>
+</div>
+</div>
+</div>
+</section>
+<section class="section section--compact"><div class="container final-panel">
+<div><p class="overline">Valor operativo</p><h2 class="section-title">Convierte un punto ciego en una zona de seguridad gestionada</h2><p class="section-copy">El sistema añade una capa de detección visual alrededor del vehículo, ayudando a los operadores a responder a personas en zonas de riesgo configuradas antes de que un acercamiento crítico se convierta en contacto.</p></div>
+<div class="final-panel__aside"><p class="section-copy">Un piloto práctico comienza con un solo vehículo, una ruta de alto riesgo y un comportamiento de advertencia o frenado claramente definido.</p><a class="text-link" href="#deployment">Revisa las opciones de despliegue →</a></div>
+</div></section>
+<section class="section" id="questions">
+<div class="container faq-layout">
+<div><p class="overline">Preguntas</p><h2 class="section-title">Antes de planear un piloto</h2></div>
+<div class="faq-list">
+<details class="faq-item"><summary>¿Es solo una cámara trasera?</summary><p>No. La cámara detecta peatones dentro de zonas de riesgo configuradas y puede proporcionar advertencias visuales y sonoras al operador. Una salida de alarma también puede soportar la lógica de seguridad del vehículo cuando es posible una integración segura.</p></details>
+<details class="faq-item"><summary>¿El sistema es solo para carretillas elevadoras?</summary><p>No. El mismo enfoque puede adaptarse a otros vehículos de almacén e industriales con riesgo de punto ciego o tráfico mixto.</p></details>
+<details class="faq-item"><summary>¿Puede soportar detención automática?</summary><p>El sistema puede proporcionar una salida de alarma para la integración del sistema de parada. La implementación final depende del circuito de control del vehículo y de una evaluación de ingeniería segura.</p></details>
+<details class="faq-item"><summary>¿El peatón necesita llevar una placa?</summary><p>No se requiere ninguna etiqueta portátil para la detección visual de peatones. La cámara analiza la escena alrededor del vehículo.</p></details>
+<details class="faq-item"><summary>¿Puede funcionar el hardware en entornos hostiles?</summary><p>El hardware disponible para cámaras industriales incluye opciones con certificación IP69K. La carcasa final y la instalación se seleccionan para el entorno operativo.</p></details>
+<details class="faq-item"><summary>¿En qué se diferencia esto de los sistemas RFID o de etiquetas UWB?</summary><p>Los sistemas basados en etiquetas solo detectan a las personas que llevan una etiqueta. La cámara de IA detecta visualmente a cualquier persona dentro de las zonas de riesgo configuradas, por lo que visitantes, contratistas y personal desconocido también están protegidos — y no hay baterías de etiquetas que gestionar.</p></details>
+<details class="faq-item"><summary>¿A qué vehículos se puede instalar el sistema?</summary><p>Las carretillas elevadoras, bogies de alcance y vehículos similares de almacén son el caso de uso principal. El mismo hardware puede adaptarse a otros vehículos industriales con riesgo de punto ciego tras una evaluación de ingeniería.</p></details>
+<details class="faq-item"><summary>¿Sustituye las normas de segregación peatonal?</summary><p>No. Complementa las prácticas de seguridad en el transporte en el lugar de trabajo, como las directrices HSE en el Reino Unido y las normas de OSHA en EE. UU. La segregación física, la formación y el enrutamiento del tráfico siguen siendo los principales; La detección cubre el riesgo residual en tráfico mixto.</p></details>
+</div>
+</div>
+</section>
+<section class="section section--compact" id="contact">
+<div class="container final-panel contact-panel">
+<div class="contact-panel__copy"><p class="overline">Empieza por la ruta crítica</p><h2 class="section-title">Dinos dónde está el punto ciego</h2><p class="section-copy">Comparte el tipo de vehículo, la zona de operación y el desafío de seguridad. Utilizaremos los detalles para preparar una discusión técnica enfocada sobre la cobertura de cámaras, las advertencias y la integración opcional de paradas.</p></div>
+<form action="https://formspree.io/f/xyeypeab" class="lead-form" data-error-message="La solicitud no pudo ser enviada. Por favor, inténtalo de nuevo." data-lead-form="" data-rate-limit-message="Se enviaron demasiadas solicitudes. Por favor, espera e inténtalo de nuevo." data-success-message="Gracias. Recibimos su solicitud y responderemos por correo electrónico." method="POST">
+<input name="_subject" type="hidden" value="New ITkasta.com demo enquiry — ES"/>
+<input name="locale" type="hidden" value="es"/>
+<input name="source" type="hidden" value="itkasta.com ES landing page"/>
+<div aria-hidden="true" class="form-honeypot"><label for="website-es">Sitio web</label><input autocomplete="off" id="website-es" name="_gotcha" tabindex="-1" type="text"/></div>
+<div class="lead-form__grid">
+<label class="form-field" for="contact-name-es"><span>Nombre</span><input autocomplete="name" id="contact-name-es" name="name" required="" type="text"/></label>
+<label class="form-field" for="contact-company-es"><span>Compañía</span><input autocomplete="organization" id="contact-company-es" name="company" required="" type="text"/></label>
+<label class="form-field form-field--wide" for="contact-email-es"><span>Correo electrónico de trabajo</span><input autocomplete="email" id="contact-email-es" inputmode="email" name="email" required="" type="email"/></label>
+<label class="form-field form-field--wide" for="contact-message-es"><span>Vehículo o desafío de seguridad</span><textarea id="contact-message-es" name="message" rows="4"></textarea></label>
+</div>
+<label class="form-consent" for="contact-consent-es"><input id="contact-consent-es" name="privacy-consent" required="" type="checkbox" value="accepted"/><span>He leído el <a href="/es/privacy/">aviso de privacidad</a> y acepto que ITkasta utilice estos datos para responder a mi consulta.</span></label>
+<button class="button button--primary lead-form__submit" data-error-label="Inténtalo de nuevo" data-idle-label="Solicita una demo" data-loading-label="Enviando..." data-submit-button="" data-success-label="Solicitud enviada" type="submit"><span data-submit-label="">Solicita una demo</span></button>
+<p aria-live="polite" class="lead-form__status" data-form-status="" role="status"></p>
+<noscript><p class="lead-form__note">Tras enviarla, Formspree abrirá una página de confirmación.</p></noscript>
+</form>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container site-footer__inner">
+<div><a class="wordmark" href="/es/">ITkasta</a><p>Sistemas de detección de peatones con IA y prevención de colisiones para carretillas elevadoras y vehículos industriales.</p><a class="footer-email" href="#contact">Envía una consulta</a></div>
+<div class="site-footer__nav">
+<nav aria-label="Navegación a pie" class="footer-links"><a href="#system">Cómo funciona</a><a href="#applications">Aplicaciones</a><a href="#deployment">Instalación</a><a href="#questions">FAQ</a><a href="/es/insights/">Guías</a><a href="/es/privacy/">Privacidad</a></nav>
+<ul aria-label="Idioma" class="lang-switch lang-switch--footer"><li><a href="/" hreflang="en" lang="en">EN</a></li><li><a href="/de/" hreflang="de" lang="de">DE</a></li><li><a href="/fr/" hreflang="fr" lang="fr">FR</a></li><li><a aria-current="page" href="/es/" hreflang="es" lang="es">ES</a></li><li><a href="/it/" hreflang="it" lang="it">IT</a></li><li><a href="/pl/" hreflang="pl" lang="pl">PL</a></li><li><a href="/nl/" hreflang="nl" lang="nl">NL</a></li><li><a href="/pt/" hreflang="pt" lang="pt">PT</a></li></ul>
+<p class="copyright">© ITkasta 2026</p>
+</div>
+</div>
+</footer>
+</body>
+</html>

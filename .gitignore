@@ -2,3 +2,4 @@
 artifacts/
 .omo/
 TASK-SPEC-*.md
+.seo-cache/

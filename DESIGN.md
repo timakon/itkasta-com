@@ -103,8 +103,9 @@ Base unit: 4px.
 
 ### Language switch
 
-- **Structure**: semantic list of EN, DE and FR links, reused in the header, mobile menu and footer.
+- **Structure**: a compact native disclosure in the desktop header plus semantic lists of EN, DE, FR, ES, IT, PL, NL and PT links in the mobile menu and footer.
 - **States**: the current locale uses `aria-current="page"` and the accent color; all links retain visible focus.
+- **Layout**: the desktop panel uses a two-column list of language autonyms; mobile uses a four-column code grid so eight choices remain scannable without widening the navigation.
 
 ### Comparison table
 
@@ -190,4 +191,4 @@ Strategy: mixed tonal shift with a single subtle border. No card shadows. Depth 
 
 | Item | Location | Why accepted | Owner / Exit |
 |---|---|---|---|
-| Privacy notice is English-only | DE/FR lead form consent | Localized legal pages were explicitly deferred; the language is disclosed beside each link. | Add localized privacy pages before jurisdiction-specific campaigns. |
+No accepted design or accessibility debt is currently recorded.

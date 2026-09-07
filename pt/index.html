@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html lang="pt">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Deteção de peões para empilhadores | ITkasta</title>
+<meta content="Câmara de IA para detetar peões junto de empilhadores: alerta o operador e suporta paragem automática opcional. Sem etiquetas, reequipável, IP69K." name="description"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="#07111f" name="theme-color"/>
+<link href="https://itkasta.com/pt/" rel="canonical"/><link href="https://itkasta.com/" hreflang="en" rel="alternate"/><link href="https://itkasta.com/de/" hreflang="de" rel="alternate"/><link href="https://itkasta.com/fr/" hreflang="fr" rel="alternate"/><link href="https://itkasta.com/es/" hreflang="es" rel="alternate"/><link href="https://itkasta.com/it/" hreflang="it" rel="alternate"/><link href="https://itkasta.com/pl/" hreflang="pl" rel="alternate"/><link href="https://itkasta.com/nl/" hreflang="nl" rel="alternate"/><link href="https://itkasta.com/pt/" hreflang="pt" rel="alternate"/><link href="https://itkasta.com/" hreflang="x-default" rel="alternate"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="font" crossorigin="" href="/assets/fonts/inter-tight-latin-600-normal.woff2" rel="preload" type="font/woff2"/>
+<link as="image" fetchpriority="high" href="/assets/images/hero.webp" imagesizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(100vw - 64px), 50vw" imagesrcset="/assets/images/hero-720.webp 720w, /assets/images/hero.webp 1922w" rel="preload" type="image/webp"/>
+<link href="/assets/styles.css" rel="stylesheet"/>
+<script defer="" src="/assets/site.js"></script>
+<meta content="website" property="og:type"/>
+<meta content="ITkasta" property="og:site_name"/>
+<meta content="pt_PT" property="og:locale"/><meta content="nl_NL" property="og:locale:alternate"/><meta content="pl_PL" property="og:locale:alternate"/><meta content="it_IT" property="og:locale:alternate"/><meta content="es_ES" property="og:locale:alternate"/><meta content="fr_FR" property="og:locale:alternate"/><meta content="de_DE" property="og:locale:alternate"/><meta content="en_US" property="og:locale:alternate"/>
+<meta content="Deteção de peões para empilhadores | ITkasta" property="og:title"/>
+<meta content="Câmara de IA para detetar peões junto de empilhadores: alerta o operador e suporta paragem automática opcional. Sem etiquetas, reequipável, IP69K." property="og:description"/>
+<meta content="https://itkasta.com/pt/" property="og:url"/>
+<meta content="https://itkasta.com/assets/images/og-image.webp" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Forklift pedestrian detection system in a warehouse" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Deteção de peões para empilhadores | ITkasta" name="twitter:title"/>
+<meta content="Câmara de IA para detetar peões junto de empilhadores: alerta o operador e suporta paragem automática opcional. Sem etiquetas, reequipável, IP69K." name="twitter:description"/>
+<meta content="https://itkasta.com/assets/images/og-image.webp" name="twitter:image"/>
+<meta content="Forklift pedestrian detection system in a warehouse" name="twitter:image:alt"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://itkasta.com/#organization",
+      "name": "ITkasta",
+      "url": "https://itkasta.com/pt/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://itkasta.com/#website",
+      "url": "https://itkasta.com/pt/",
+      "name": "ITkasta",
+      "publisher": {
+        "@id": "https://itkasta.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://itkasta.com/pt/#webpage",
+      "url": "https://itkasta.com/pt/",
+      "name": "Deteção e Prevenção de Colisões em Empilhadores | ITkasta",
+      "description": "Câmara de deteção de peões com IA para empilhadores: avisos do operador e paragem automática opcional antes do contacto. Sem etiqueta, retrofit, IP69K.",
+      "inLanguage": "pt",
+      "isPartOf": {
+        "@id": "https://itkasta.com/#website"
+      },
+      "about": {
+        "@id": "https://itkasta.com/pt/#ai-camera"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://itkasta.com/pt/#primary-image"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://itkasta.com/pt/#primary-image",
+      "url": "https://itkasta.com/assets/images/hero.webp",
+      "width": 1922,
+      "height": 930
+    },
+    {
+      "@type": "Service",
+      "@id": "https://itkasta.com/pt/#ai-camera",
+      "name": "ITkasta Câmara de Deteção de Peões com IA para Empilhadores",
+      "description": "Câmara de deteção de peões com IA para empilhadores: avisos do operador e paragem automática opcional antes do contacto. Sem etiqueta, retrofit, IP69K.",
+      "image": "https://itkasta.com/assets/images/hero.webp",
+      "url": "https://itkasta.com/pt/",
+      "serviceType": "Fornecimento e integração do sistema de deteção de peões com empilhadores",
+      "provider": {
+        "@id": "https://itkasta.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://itkasta.com/pt/#webpage"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://itkasta.com/pt/#auto-stop-demo",
+      "name": "Deteção de peões com IA: demonstração automática de paragem de empilhador",
+      "description": "A câmara de IA deteta um peão no caminho do empilhador e aciona a saída de paragem antes do contacto.",
+      "thumbnailUrl": "https://itkasta.com/assets/images/video-thumb.jpg",
+      "uploadDate": "2026-08-31",
+      "duration": "PT26S",
+      "contentUrl": "https://itkasta.com/assets/video/auto-stop-demo.mp4",
+      "inLanguage": "pt",
+      "isFamilyFriendly": true
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://itkasta.com/pt/#faq",
+      "inLanguage": "pt",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Isto é só uma câmara de recuo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A câmara deteta peões dentro de zonas de risco configuradas e pode fornecer avisos visuais e sonoros ao operador. Uma saída de alarme pode também suportar a lógica de segurança do veículo quando é possível uma integração segura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O sistema é só para empilhadores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A mesma abordagem pode ser adaptada a outros veículos de armazéns e industriais com risco de ponto morto ou tráfego misto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Consegue suportar paragem automática?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O sistema pode fornecer uma saída de alarme para integração do sistema de paragem. A implementação final depende do circuito de controlo do veículo e de uma avaliação de engenharia segura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O peão precisa de usar uma etiqueta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não é necessária qualquer etiqueta vestível para a deteção visual de peões. A câmara analisa a cena em redor do veículo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O hardware pode funcionar em ambientes hostis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O hardware disponível para câmaras industriais inclui opções com classificação IP69K. O invólucro final e a instalação são selecionados para o ambiente operacional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Em que é que isto difere dos sistemas RFID ou de etiquetas UWB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os sistemas baseados em etiquetas só detetam pessoas que usam uma etiqueta. A câmara de IA deteta visualmente qualquer pessoa dentro das zonas de risco configuradas, por isso visitantes, empreiteiros e pessoal desconhecido também estão protegidos — e não há baterias de etiquetas para gerir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Em que veículos pode ser instalado o sistema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Empilhadores de contrapeso, camiões de alcance e veículos de armazém semelhantes são o caso de uso central. O mesmo hardware pode ser adaptado a outros veículos industriais com risco de ponto cego após uma avaliação de engenharia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Substitui as regras de segregação pedonal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Complementa as práticas de segurança nos transportes no local de trabalho, como as orientações HSE no Reino Unido e as regras da OSHA nos EUA. A segregação física, o treino e o encaminhamento do tráfego mantêm-se como prioridade; A deteção cobre o risco residual em tráfego misto."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Saltar para o conteúdo</a>
+<header class="site-header">
+<div class="container site-header__inner">
+<a aria-label="ITkasta casa" class="wordmark" href="/pt/">ITkasta</a>
+<nav aria-label="Navegação primária" class="desktop-nav">
+<a href="#system">Como funciona</a><a href="#risk-zones">Zonas de segurança</a><a href="#applications">Aplicações</a><a href="#deployment">Instalação</a><a href="/pt/insights/">Guias</a>
+</nav>
+<div class="header-actions">
+<details class="lang-menu"><summary aria-label="Escolher idioma"><span>PT</span><span aria-hidden="true" class="lang-menu__chevron"></span></summary><ul aria-label="Idioma" class="lang-menu__panel"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li><li><a aria-current="page" href="/pt/" hreflang="pt" lang="pt">Português</a></li></ul></details>
+<a class="button button--primary button--small header-demo" href="#contact">Solicite uma demo</a>
+<details class="mobile-nav">
+<summary aria-label="Navegação aberta"><span aria-hidden="true" class="menu-icon"></span></summary>
+<div class="mobile-nav__panel">
+<nav aria-label="Navegação móvel" class="mobile-nav__links">
+<a href="#system">Como funciona</a><a href="#risk-zones">Zonas de segurança</a><a href="#applications">Aplicações</a><a href="#deployment">Instalação</a><a href="/pt/insights/">Guias</a>
+</nav>
+<ul aria-label="Idioma" class="lang-switch lang-switch--mobile"><li><a href="/" hreflang="en" lang="en">EN</a></li><li><a href="/de/" hreflang="de" lang="de">DE</a></li><li><a href="/fr/" hreflang="fr" lang="fr">FR</a></li><li><a href="/es/" hreflang="es" lang="es">ES</a></li><li><a href="/it/" hreflang="it" lang="it">IT</a></li><li><a href="/pl/" hreflang="pl" lang="pl">PL</a></li><li><a href="/nl/" hreflang="nl" lang="nl">NL</a></li><li><a aria-current="page" href="/pt/" hreflang="pt" lang="pt">PT</a></li></ul>
+</div>
+</details>
+</div>
+</div>
+</header>
+<main id="content">
+<section class="hero">
+<div class="container hero__grid">
+<div class="hero__copy">
+<p class="overline">Câmara IA de deteção de peões e prevenção de colisões para veículos industriais</p>
+<h1 class="display">Deteção de peões em empilhadores que atua antes do contacto</h1>
+<p class="lead">Uma câmara de IA vigia as zonas de perigo em redor dos seus empilhadores, avisa o operador e suporta a paragem automática antes do contacto com um peão — sem etiquetas vestíveis.</p>
+<div class="button-row">
+<a class="button button--primary" href="#contact">Solicite uma demo</a>
+<a class="button button--secondary" href="#system">Vê como funciona</a>
+</div>
+</div>
+<div class="media-frame media-frame--hero">
+<img alt="Câmara de IA de empilhador a detetar um peão numa zona de perigo num armazém" fetchpriority="high" height="930" sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(100vw - 64px), 50vw" src="/assets/images/hero.webp" srcset="/assets/images/hero-720.webp 720w, /assets/images/hero.webp 1922w" width="1922"/>
+</div>
+</div>
+</section>
+<section aria-label="Capacidades do sistema" class="proof-band">
+<div class="container proof-grid">
+<article class="proof-item"><h2>Deteção de peões por IA</h2><p>Identifica pessoas dentro de zonas de perigo configuradas para veículos sem etiquetas vestíveis.</p></article>
+<article class="proof-item"><h2>Aviso do operador</h2><p>Fornece alertas visuais e sonoros claros quando surge uma abordagem crítica.</p></article>
+<article class="proof-item"><h2>Paragem automática opcional</h2><p>Pode suportar a paragem do veículo quando o circuito de controlo permite uma integração segura.</p></article>
+</div>
+</section>
+<section class="section" id="system">
+<div class="container split">
+<div class="split__media">
+<div class="media-frame media-frame--evidence">
+<video aria-label="Demonstração automática de paragem de empilhador" controls="" muted="" playsinline="" poster="/assets/images/video-thumb.jpg" preload="none"><source src="/assets/video/auto-stop-demo.mp4" type="video/mp4"/>O seu navegador não suporta vídeo incorporado.</video>
+</div>
+<p class="media-caption">Demonstração automática de paragem: a câmara de IA deteta um peão no caminho do empilhador e aciona a saída de paragem antes do contacto.</p>
+</div>
+<div>
+<p class="overline">Da deteção à ação</p>
+<h2 class="section-title">Prevenção de colisões para pontos cegos e trânsito misto</h2>
+<p class="section-copy">A câmara analisa as pessoas no percurso do veículo, separa as zonas de aviso e emite um alarme quando o nível de risco muda.</p>
+<ol class="workflow">
+<li class="workflow-step"><span class="step-label">Passo 1</span><h3>Detetar</h3><p>Identifique as pessoas em redor da zona de movimento de veículos.</p></li>
+<li class="workflow-step"><span class="step-label">Passo 2</span><h3>Avaliar</h3><p>Analisar a distância e a trajetória de desenvolvimento.</p></li>
+<li class="workflow-step"><span class="step-label">Passo 3</span><h3>Alertar</h3><p>Acionar alertas visuais e audíveis escalantes do operador.</p></li>
+<li class="workflow-step"><span class="step-label">Passo 4</span><h3>Intervir</h3><p>Forneça uma saída de alarme para a lógica de segurança aprovada do veículo.</p></li>
+</ol>
+</div>
+</div>
+</section>
+<section class="section" id="how-it-sees">
+<div class="container">
+<p class="overline">Deteção em ação</p>
+<h2 class="section-title">Como a câmara de IA vê uma zona de perigo — antes e depois</h2>
+<p class="section-copy">Sem ser detetado, o operador descobre a pessoa no último momento. Com zonas de aviso e paragem calibradas, a mesma situação produz um alerta crescente — e, quando integrado, um sinal de paragem.</p>
+<div class="media-frame media-frame--diagram"><img alt="Antes e depois: empilhador a aproximar-se de um peão sem avisos versus deteção por IA com zonas de aviso e paragem automática" decoding="async" height="552" loading="lazy" src="/assets/images/install-scheme.webp" width="1202"/></div>
+</div>
+</section>
+<section class="section" id="risk-zones">
+<div class="container split split--reverse">
+<div class="split__media media-stack">
+<div class="media-frame media-frame--evidence"><img alt="Cobertura de deteção de peões por empilhadores em torno de veículos industriais" decoding="async" height="1412" loading="lazy" src="/assets/images/danger-zone.webp" width="1600"/></div>
+<div class="media-frame media-frame--diagram"><img alt="Zonas de deteção de pontos cegos para empilhadores com um peão detetado atrás do veículo" decoding="async" height="520" loading="lazy" src="/assets/images/blind-spot-diagram.svg" width="1200"/></div>
+<p class="media-caption">Área tracejada em vermelho — zona crítica (parar a saída) · Área tracejada âmbar — zona de alerta precoce · Quadro azul — peão detetado</p>
+</div>
+<div>
+<p class="overline">Deteção de pontos mortos e zonas de alerta</p>
+<h2 class="section-title">O sistema observa o que o operador não consegue</h2>
+<div class="feature-list">
+<article class="feature"><h3>Deteção de peões em tempo real</h3><p>Deteta uma pessoa em zonas próximas de perigo, incluindo posições corporais não ideais e cenários complexos de manobra.</p></article>
+<article class="feature"><h3>Aviso sonoro e saída de alarme</h3><p>Fornece fluxo de aviso escalonante e suporta a integração com lógica externa de alarme ou bloqueio.</p></article>
+<article class="feature"><h3>Integração de sistemas de paragens</h3><p>Quando o risco de trajetória se torna crítico, uma saída de alarme pode suportar a ação de paragem em vez de uma resposta apenas de aviso.</p></article>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="vs-tags">
+<div class="container">
+<p class="overline">Sem etiqueta por design</p>
+<h2 class="section-title">Deteção de IA sem etiquetas vs sistemas RFID e UWB</h2>
+<p class="section-copy">Sistemas de proximidade baseados em etiquetas só veem pessoas a usar etiqueta. A deteção de IA baseada em câmaras é visual — nada para usar, distribuir, carregar ou substituir.</p>
+<div aria-label="Comparação entre sistemas baseados em etiquetas e a câmara de IA ITkasta. Desloca horizontalmente para ver todas as colunas." class="table-scroll" role="region" tabindex="0">
+<table class="compare-table">
+<thead><tr><th scope="col">Aspeto</th><th scope="col">Sistemas baseados em etiquetas (RFID / UWB)</th><th scope="col">ITkasta câmara de IA</th></tr></thead>
+<tbody>
+<tr><th scope="row">O que o peão veste</th><td>Uma etiqueta ou emblema vestível</td><td>Nada — a deteção é visual</td></tr>
+<tr><th scope="row">Quem está protegido</th><td>Só pessoas que usam etiquetas</td><td>Qualquer pessoa que a câmara veja na zona, incluindo visitantes e empreiteiros</td></tr>
+<tr><th scope="row">Como escala</th><td>Os custos normalmente aumentam com o número de pessoas etiquetadas</td><td>Escala com a frota de veículos, não com o número de funcionários</td></tr>
+<tr><th scope="row">Manutenção diária</th><td>Baterias de etiquetas, perda e distribuição</td><td>Não há distintivos para emitir, cobrar ou recolher</td></tr>
+<tr><th scope="row">Lógica de alerta</th><td>Proximidade entre a etiqueta e o veículo</td><td>Pessoa detetada dentro de zonas de risco calibradas</td></tr>
+</tbody>
+</table>
+</div>
+<p aria-hidden="true" class="table-scroll-hint">Deslize ou role para comparar todas as colunas →</p>
+</div>
+</section>
+<section class="section" id="applications">
+<div class="container">
+<p class="overline">Aplicações</p><h2 class="section-title">Onde a deteção de peões por empilhadores compensa</h2>
+<div class="proof-grid proof-grid--applications">
+<article class="proof-item"><h3>Armazéns e logística</h3><p>Corredores de estantes, áreas de cais e passadiços partilhados onde empilhadores e pessoas trabalham no mesmo espaço.</p></article>
+<article class="proof-item"><h3>Fábricas de fabrico</h3><p>Zonas de entrega e feeds de produção onde o tráfego de visitantes e empreiteiros é difícil de controlar.</p></article>
+<article class="proof-item"><h3>Portos e terminais</h3><p>Tráfego misto de maquinaria pesada e pessoas, especialmente nas mudanças de turno.</p></article>
+<article class="proof-item"><h3>Pedreiras e maquinaria pesada</h3><p>Os pontos cegos à volta das carregadoras e basculantes são maiores; As zonas de câmara adaptam-se à máquina.</p></article>
+<article class="proof-item"><h3>Reciclagem e ferro-velhos</h3><p>Mistura constante entre peões e veículos em condições difíceis ao ar livre.</p></article>
+</div>
+</div>
+</section>
+<section class="section" id="deployment">
+<div class="container">
+<p class="overline">Instalação</p><h2 class="section-title">Equipe os empilhadores que já operam nas suas instalações</h2>
+<p class="section-copy">Comece com uma direção crítica ou expanda a cobertura nos ângulos cegos traseiros, laterais e dianteiros. O layout final depende do veículo e do processo operacional.</p>
+<div class="deployment-grid">
+<div class="media-frame media-frame--product"><img alt="ITkasta unidade de câmara de deteção de peões com IA para veículos industriais" decoding="async" height="553" loading="lazy" src="/assets/images/device-render.webp" width="700"/></div>
+<div class="deployment-features">
+<article class="feature"><h3>1 a 4 câmaras</h3><p>Cubra uma direção crítica ou vários pontos cegos de veículos.</p></article>
+<article class="feature"><h3>Alertas visuais e sonoros</h3><p>Dê ao operador um aviso claro sem etiquetas vestíveis adicionais.</p></article>
+<article class="feature"><h3>Instalação industrial</h3><p>Selecione as posições das câmaras, monitorize a colocação e a cablagem de cada veículo.</p></article>
+<article class="feature"><h3>Integração liderada pela engenharia</h3><p>Ligue a lógica de alarme ou paragem apenas depois de avaliar o circuito do veículo e os riscos operacionais.</p></article>
+<article class="feature"><h3>Hardware para ambiente hostil</h3><p>Existem opções de câmaras com classificação IP69K para lavagem e pó exterior; Os recintos são selecionados por local.</p></article>
+</div>
+</div>
+</div>
+</section>
+<section class="section section--compact"><div class="container final-panel">
+<div><p class="overline">Valor operacional</p><h2 class="section-title">Transforme um ponto cego numa zona de segurança gerida</h2><p class="section-copy">O sistema adiciona uma camada de deteção visual em redor do veículo, ajudando os operadores a responder a pessoas em zonas de risco configuradas antes que uma aproximação crítica se torne contacto.</p></div>
+<div class="final-panel__aside"><p class="section-copy">Um piloto prático começa com um veículo, uma rota de alto risco e um comportamento de aviso ou paragem claramente definido.</p><a class="text-link" href="#deployment">Analise as opções de implementação →</a></div>
+</div></section>
+<section class="section" id="questions">
+<div class="container faq-layout">
+<div><p class="overline">Perguntas</p><h2 class="section-title">Antes de planear um projeto-piloto</h2></div>
+<div class="faq-list">
+<details class="faq-item"><summary>Isto é só uma câmara de recuo?</summary><p>Não. A câmara deteta peões dentro de zonas de risco configuradas e pode fornecer avisos visuais e sonoros ao operador. Uma saída de alarme pode também suportar a lógica de segurança do veículo quando é possível uma integração segura.</p></details>
+<details class="faq-item"><summary>O sistema é só para empilhadores?</summary><p>Não. A mesma abordagem pode ser adaptada a outros veículos de armazéns e industriais com risco de ponto morto ou tráfego misto.</p></details>
+<details class="faq-item"><summary>Consegue suportar paragem automática?</summary><p>O sistema pode fornecer uma saída de alarme para integração do sistema de paragem. A implementação final depende do circuito de controlo do veículo e de uma avaliação de engenharia segura.</p></details>
+<details class="faq-item"><summary>O peão precisa de usar uma etiqueta?</summary><p>Não é necessária qualquer etiqueta vestível para a deteção visual de peões. A câmara analisa a cena em redor do veículo.</p></details>
+<details class="faq-item"><summary>O hardware pode funcionar em ambientes hostis?</summary><p>O hardware disponível para câmaras industriais inclui opções com classificação IP69K. O invólucro final e a instalação são selecionados para o ambiente operacional.</p></details>
+<details class="faq-item"><summary>Em que é que isto difere dos sistemas RFID ou de etiquetas UWB?</summary><p>Os sistemas baseados em etiquetas só detetam pessoas que usam uma etiqueta. A câmara de IA deteta visualmente qualquer pessoa dentro das zonas de risco configuradas, por isso visitantes, empreiteiros e pessoal desconhecido também estão protegidos — e não há baterias de etiquetas para gerir.</p></details>
+<details class="faq-item"><summary>Em que veículos pode ser instalado o sistema?</summary><p>Empilhadores de contrapeso, camiões de alcance e veículos de armazém semelhantes são o caso de uso central. O mesmo hardware pode ser adaptado a outros veículos industriais com risco de ponto cego após uma avaliação de engenharia.</p></details>
+<details class="faq-item"><summary>Substitui as regras de segregação pedonal?</summary><p>Não. Complementa as práticas de segurança nos transportes no local de trabalho, como as orientações HSE no Reino Unido e as regras da OSHA nos EUA. A segregação física, o treino e o encaminhamento do tráfego mantêm-se como prioridade; A deteção cobre o risco residual em tráfego misto.</p></details>
+</div>
+</div>
+</section>
+<section class="section section--compact" id="contact">
+<div class="container final-panel contact-panel">
+<div class="contact-panel__copy"><p class="overline">Comece pela rota crítica</p><h2 class="section-title">Diga-nos onde se encontra o ponto cego</h2><p class="section-copy">Partilhe o tipo de veículo, a área de operação e o desafio de segurança. Utilizaremos os detalhes para preparar uma discussão técnica focada sobre cobertura de câmaras, avisos e integração opcional de paragens.</p></div>
+<form action="https://formspree.io/f/xyeypeab" class="lead-form" data-error-message="O pedido não pôde ser enviado. Por favor, tente novamente." data-lead-form="" data-rate-limit-message="Foram enviados demasiados pedidos. Por favor, aguarde e tente novamente." data-success-message="Obrigado. Recebemos o seu pedido e responderemos por email." method="POST">
+<input name="_subject" type="hidden" value="New ITkasta.com demo enquiry — PT"/>
+<input name="locale" type="hidden" value="pt"/>
+<input name="source" type="hidden" value="itkasta.com PT landing page"/>
+<div aria-hidden="true" class="form-honeypot"><label for="website-pt">Website</label><input autocomplete="off" id="website-pt" name="_gotcha" tabindex="-1" type="text"/></div>
+<div class="lead-form__grid">
+<label class="form-field" for="contact-name-pt"><span>Nome</span><input autocomplete="name" id="contact-name-pt" name="name" required="" type="text"/></label>
+<label class="form-field" for="contact-company-pt"><span>Empresa</span><input autocomplete="organization" id="contact-company-pt" name="company" required="" type="text"/></label>
+<label class="form-field form-field--wide" for="contact-email-pt"><span>Email de trabalho</span><input autocomplete="email" id="contact-email-pt" inputmode="email" name="email" required="" type="email"/></label>
+<label class="form-field form-field--wide" for="contact-message-pt"><span>Veículo ou desafio de segurança</span><textarea id="contact-message-pt" name="message" rows="4"></textarea></label>
+</div>
+<label class="form-consent" for="contact-consent-pt"><input id="contact-consent-pt" name="privacy-consent" required="" type="checkbox" value="accepted"/><span>Li o <a href="/pt/privacy/">aviso de privacidade</a> e aceito que a ITkasta utilize estes dados para responder ao meu pedido.</span></label>
+<button class="button button--primary lead-form__submit" data-error-label="Tenta outra vez" data-idle-label="Solicite uma demo" data-loading-label="A enviar..." data-submit-button="" data-success-label="Pedido enviado" type="submit"><span data-submit-label="">Solicite uma demo</span></button>
+<p aria-live="polite" class="lead-form__status" data-form-status="" role="status"></p>
+<noscript><p class="lead-form__note">Após submeter, o Formspree abrirá uma página de confirmação.</p></noscript>
+</form>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container site-footer__inner">
+<div><a class="wordmark" href="/pt/">ITkasta</a><p>Sistemas de deteção de peões e prevenção de colisões por IA para empilhadores e veículos industriais.</p><a class="footer-email" href="#contact">Envie um pedido de informação</a></div>
+<div class="site-footer__nav">
+<nav aria-label="Navegação por rodapé" class="footer-links"><a href="#system">Como funciona</a><a href="#applications">Aplicações</a><a href="#deployment">Instalação</a><a href="#questions">FAQ</a><a href="/pt/insights/">Guias</a><a href="/pt/privacy/">Privacidade</a></nav>
+<ul aria-label="Idioma" class="lang-switch lang-switch--footer"><li><a href="/" hreflang="en" lang="en">EN</a></li><li><a href="/de/" hreflang="de" lang="de">DE</a></li><li><a href="/fr/" hreflang="fr" lang="fr">FR</a></li><li><a href="/es/" hreflang="es" lang="es">ES</a></li><li><a href="/it/" hreflang="it" lang="it">IT</a></li><li><a href="/pl/" hreflang="pl" lang="pl">PL</a></li><li><a href="/nl/" hreflang="nl" lang="nl">NL</a></li><li><a aria-current="page" href="/pt/" hreflang="pt" lang="pt">PT</a></li></ul>
+<p class="copyright">© 2026 ITkasta</p>
+</div>
+</div>
+</footer>
+</body>
+</html>

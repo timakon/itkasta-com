@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html lang="pt">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Câmara IA e deteção de peões em empilhadores | ITkasta</title>
+<meta content="Guia prático sobre deteção visual, zonas de aviso calibradas, funcionamento sem etiquetas e sinais de paragem opcionais." name="description"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="#07111f" name="theme-color"/>
+<link href="https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/" rel="canonical"/><link href="https://itkasta.com/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="en" rel="alternate"/><link href="https://itkasta.com/de/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="de" rel="alternate"/><link href="https://itkasta.com/fr/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="fr" rel="alternate"/><link href="https://itkasta.com/es/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="es" rel="alternate"/><link href="https://itkasta.com/it/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="it" rel="alternate"/><link href="https://itkasta.com/pl/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="pl" rel="alternate"/><link href="https://itkasta.com/nl/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="nl" rel="alternate"/><link href="https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="pt" rel="alternate"/><link href="https://itkasta.com/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="x-default" rel="alternate"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link as="font" crossorigin="" href="/assets/fonts/inter-tight-latin-600-normal.woff2" rel="preload" type="font/woff2"/>
+<link as="image" fetchpriority="high" href="/assets/images/danger-zone.webp" rel="preload" type="image/webp"/>
+<link href="/assets/styles.css" rel="stylesheet"/>
+<script defer="" src="/assets/site.js"></script>
+<meta content="article" property="og:type"/>
+<meta content="ITkasta" property="og:site_name"/>
+<meta content="pt_PT" property="og:locale"/><meta content="nl_NL" property="og:locale:alternate"/><meta content="pl_PL" property="og:locale:alternate"/><meta content="it_IT" property="og:locale:alternate"/><meta content="es_ES" property="og:locale:alternate"/><meta content="fr_FR" property="og:locale:alternate"/><meta content="de_DE" property="og:locale:alternate"/><meta content="en_US" property="og:locale:alternate"/>
+<meta content="Câmara IA e deteção de peões em empilhadores | ITkasta" property="og:title"/>
+<meta content="Guia prático sobre deteção visual, zonas de aviso calibradas, funcionamento sem etiquetas e sinais de paragem opcionais." property="og:description"/>
+<meta content="https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/" property="og:url"/>
+<meta content="https://itkasta.com/assets/images/danger-zone.webp" property="og:image"/>
+<meta content="1600" property="og:image:width"/>
+<meta content="1412" property="og:image:height"/>
+<meta content="Configured pedestrian detection zones around a forklift" property="og:image:alt"/>
+<meta content="2026-09-04" property="article:published_time"/>
+<meta content="2026-09-04" property="article:modified_time"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Câmara IA e deteção de peões em empilhadores | ITkasta" name="twitter:title"/>
+<meta content="Guia prático sobre deteção visual, zonas de aviso calibradas, funcionamento sem etiquetas e sinais de paragem opcionais." name="twitter:description"/>
+<meta content="https://itkasta.com/assets/images/danger-zone.webp" name="twitter:image"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://itkasta.com/#organization",
+      "name": "ITkasta",
+      "url": "https://itkasta.com/pt/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://itkasta.com/#website",
+      "url": "https://itkasta.com/pt/",
+      "name": "ITkasta",
+      "publisher": {
+        "@id": "https://itkasta.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/#webpage",
+      "url": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/",
+      "name": "Como funcionam as câmaras de deteção de peões por IA em empilhadores",
+      "description": "Aprenda como as câmaras de deteção de peões com IA para empilhadores identificam pessoas, utilizam zonas de aviso calibradas e suportam alertas ou saídas opcionais de paragens sem etiquetas vestíveis.",
+      "inLanguage": "pt",
+      "isPartOf": {
+        "@id": "https://itkasta.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/#primary-image"
+      },
+      "mainEntity": {
+        "@id": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/#article"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/#primary-image",
+      "url": "https://itkasta.com/assets/images/danger-zone.webp",
+      "width": 1600,
+      "height": 1412
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/#article",
+      "headline": "Como funcionam as câmaras de deteção de peões por IA em empilhadores",
+      "description": "Aprenda como as câmaras de deteção de peões com IA para empilhadores identificam pessoas, utilizam zonas de aviso calibradas e suportam alertas ou saídas opcionais de paragens sem etiquetas vestíveis.",
+      "image": {
+        "@id": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/#primary-image"
+      },
+      "datePublished": "2026-09-04",
+      "dateModified": "2026-09-04",
+      "inLanguage": "pt",
+      "author": {
+        "@id": "https://itkasta.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://itkasta.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/#webpage"
+      },
+      "articleSection": "Segurança em empilhadores",
+      "keywords": [
+        "forklift pedestrian detection",
+        "AI safety camera",
+        "forklift blind spots",
+        "tagless pedestrian detection",
+        "collision avoidance"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://itkasta.com/pt/insights/how-ai-pedestrian-detection-cameras-work/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Casa",
+          "item": "https://itkasta.com/pt/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Perceções",
+          "item": "https://itkasta.com/pt/insights/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Como funcionam as câmaras de deteção de peões por IA em empilhadores"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<a class="skip-link" href="#article">Saltar para o artigo</a>
+<header class="site-header">
+<div class="container site-header__inner">
+<a aria-label="ITkasta casa" class="wordmark" href="/pt/">ITkasta</a>
+<nav aria-label="Navegação primária" class="desktop-nav"><a href="/pt/">Produto</a><a href="/pt/#system">Como funciona</a><a href="/pt/#deployment">Instalação</a><a aria-current="page" href="/pt/insights/">Guias</a></nav>
+<div class="header-actions">
+<details class="lang-menu"><summary aria-label="Escolher idioma"><span>PT</span><span aria-hidden="true" class="lang-menu__chevron"></span></summary><ul aria-label="Idioma" class="lang-menu__panel"><li><a href="/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="en" lang="en">English</a></li><li><a href="/de/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="es" lang="es">Español</a></li><li><a href="/it/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/nl/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="nl" lang="nl">Nederlands</a></li><li><a aria-current="page" href="/pt/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="pt" lang="pt">Português</a></li></ul></details>
+<a class="button button--primary button--small header-demo" href="/pt/#contact">Solicite uma demo</a>
+<details class="mobile-nav">
+<summary aria-label="Navegação aberta"><span aria-hidden="true" class="menu-icon"></span></summary>
+<div class="mobile-nav__panel">
+<nav aria-label="Navegação móvel" class="mobile-nav__links"><a href="/pt/">Produto</a><a href="/pt/#system">Como funciona</a><a href="/pt/#deployment">Instalação</a><a aria-current="page" href="/pt/insights/">Guias</a></nav>
+<ul aria-label="Idioma" class="lang-switch lang-switch--mobile"><li><a href="/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="en" lang="en">EN</a></li><li><a href="/de/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="de" lang="de">DE</a></li><li><a href="/fr/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="fr" lang="fr">FR</a></li><li><a href="/es/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="es" lang="es">ES</a></li><li><a href="/it/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="it" lang="it">IT</a></li><li><a href="/pl/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="pl" lang="pl">PL</a></li><li><a href="/nl/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="nl" lang="nl">NL</a></li><li><a aria-current="page" href="/pt/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="pt" lang="pt">PT</a></li></ul>
+</div>
+</details>
+</div>
+</div>
+</header>
+<main id="article">
+<article>
+<header class="article-header">
+<div class="container">
+<nav aria-label="Breadcrumb" class="breadcrumbs"><ol><li><a href="/pt/">Casa</a></li><li><a href="/pt/insights/">Perceções</a></li><li aria-current="page">Guia</li></ol></nav>
+<div class="article-header__grid">
+<div class="article-header__copy">
+<p class="overline">Guia de segurança para empilhadores</p>
+<h1 class="page-title">Como funcionam as câmaras de deteção de peões por IA em empilhadores</h1>
+<p class="lead">Uma câmara observa áreas configuradas em redor do veículo, identifica as pessoas visualmente e transforma essa deteção num aviso ou num sinal opcional de sistema de paragem.</p>
+<p class="article-meta"><span>Por ITkasta</span><time datetime="2026-09-04">4 de setembro de 2026</time><span>8 minutos de leitura</span></p>
+</div>
+<figure class="article-hero-media media-frame">
+<img alt="Configurações de zonas de deteção de peões em redor de um empilhador" fetchpriority="high" height="1412" src="/assets/images/danger-zone.webp" width="1600"/>
+</figure>
+</div>
+</div>
+</header>
+<div class="container article-layout">
+<aside aria-label="Nesta página" class="article-toc">
+<p>Nesta página</p>
+<ol>
+<li><a href="#short-answer">A resposta curta</a></li>
+<li><a href="#detection-flow">O fluxo de deteção</a></li>
+<li><a href="#zones">Zonas de aviso e críticas</a></li>
+<li><a href="#tagless">Deteção sem etiqueta</a></li>
+<li><a href="#deployment">Retrofit e integração</a></li>
+<li><a href="#limits">Limites e responsabilidades</a></li>
+<li><a href="#pilot">Lista de verificação do piloto</a></li>
+</ol>
+</aside>
+<div class="article-body">
+<section id="short-answer">
+<p class="article-summary"><strong>Resposta curta:</strong> uma câmara de deteção de peões com IA analisa a cena em redor de um empilhador, identifica pessoas dentro das zonas de risco configuradas e alerta o operador. Quando o veículo e a avaliação de risco o permitem, uma saída pode também suportar uma função de paragem automática. O peão não precisa de portar matrícula.</p>
+<p>Esta é uma camada de segurança visual para as áreas que os espelhos, a visão direta e a consciência normal do operador não cobrem de forma consistente. É particularmente relevante durante marcha-atrás, manobras apertadas, trabalhos ao lado do racking e outras situações de tráfego misto.</p>
+<p>A câmara não torna o resto da segurança do transporte no local de trabalho opcional. O Executivo de Saúde e Segurança do Reino Unido afirma que os locais devem separar peões e veículos sempre que razoavelmente possível e devem utilizar rotas, passagens de nível, iluminação e formação adequadas. A deteção por câmara resolve a exposição residual onde pessoas e veículos ainda podem encontrar-se.</p>
+</section>
+<section id="detection-flow">
+<h2>De um enquadramento de câmara para um aviso de operador</h2>
+<p>Uma forma útil de compreender o sistema é como quatro decisões interligadas. Cada um tem de ser configurado para o veículo e a rota reais, em vez de ser assumido a partir de um desenho genérico.</p>
+<ol class="article-steps">
+<li><strong>Capta os arredores do veículo.</strong> Uma ou mais câmaras industriais observam as abordagens traseiras, laterais ou dianteiras selecionadas. O ponto de fixação, o campo de visão e a proteção da objetiva são tão importantes quanto a própria câmara.</li>
+<li><strong>Identifique uma pessoa na imagem.</strong> O processamento a bordo procura visualmente um peão. Como a deteção se baseia na imagem, visitantes e empreiteiros não precisam de um crachá vestível para serem visíveis para o sistema.</li>
+<li><strong>Compare a deteção com as zonas configuradas.</strong> Uma pessoa fora da área relevante não deve apresentar a mesma resposta que uma pessoa que entra no percurso do veículo. A geometria das zonas transforma uma deteção geral numa lógica de alerta específica para o local.</li>
+<li><strong>Avise ou forneça uma saída.</strong> O sistema pode apresentar avisos visuais e sonoros ao operador. Uma saída de alarme separada pode suportar lógica de paragem aprovada após a avaliação do circuito do veículo e do risco operacional.</li>
+</ol>
+<p>Esta cadeia explica porque é que uma instalação não está concluída quando o hardware é apenas aparafusado a um camião. A comissionamento deve confirmar o que a câmara consegue ver, como as zonas se alinham com o percurso do veículo e qual a resposta que os operadores devem fazer.</p>
+</section>
+<figure class="article-figure">
+<div class="media-frame media-frame--diagram"><img alt="Vista superior das zonas de aviso e deteção crítica de peões atrás de um empilhador" decoding="async" height="520" loading="lazy" src="/assets/images/blind-spot-diagram.svg" width="1200"/></div>
+<figcaption>Exemplo apenas de geometria. As zonas de aviso final e críticas são calibradas para o veículo, rota e processo operacional.</figcaption>
+</figure>
+<section id="zones">
+<h2>Porque é que as zonas de aviso e as zonas críticas são separadas</h2>
+<p>Uma única fronteira de deteção frequentemente dá ao operador pouco contexto. Um traçado em duas fases pode distinguir uma aproximação antecipada de uma pessoa entrar numa área crítica perto do percurso planeado do veículo.</p>
+<h3>Zona de alerta precoce</h3>
+<p>A zona exterior dá ao operador tempo para observar, abrandar e reavaliar a manobra. A sua função não é criar ruído constante. Deve corresponder à geometria do percurso e à forma como as pessoas realmente se movem pela área.</p>
+<h3>Zona crítica</h3>
+<p>A zona interior representa a condição mais urgente. Pode desencadear um aviso visual ou sonoro mais forte. Se o veículo for adequado e a avaliação de engenharia o apoiar, este estado pode também fornecer o sinal utilizado por uma integração aprovada com sistema de paragem.</p>
+<p>A distinção é importante porque uma má calibração cria dois problemas diferentes. Zonas demasiado largas podem produzir alarmes frequentes e não acionáveis. Zonas demasiado estreitas podem deixar tempo insuficiente para uma resposta significativa. Um piloto deve testar tanto o trabalho comum como movimentos menos frequentes, como carga, manuseamento de resíduos e mudanças de turno.</p>
+<h3>O que o operador deve experienciar</h3>
+<p>Um alerta deve responder a uma questão prática: o operador precisa de olhar, abrandar ou parar a manobra? Isto significa que a posição do monitor, o nível sonoro e a sequência de aviso têm de fazer sentido dentro da cabine, com o motor ligado e a tarefa normal em andamento.</p>
+<p>A formação deve explicar o significado de cada alerta e a ação esperada do operador. Também deve explicar o que o sistema não vê. Os operadores devem continuar os procedimentos normais de observação e controlo do veículo do local mesmo quando existam avisos de câmara ou uma saída de paragem avaliada.</p>
+<p>Durante um piloto, recolha exemplos de avisos úteis e avisos de incómodo. Reveja-as com os operadores em vez de julgar o sistema apenas a partir de uma demonstração encenada. O seu feedback ajuda a revelar se as zonas refletem a rota real e se o alerta é suficientemente claro para alterar o comportamento sem se tornar ruído de fundo.</p>
+</section>
+<section id="tagless">
+<h2>Como a deteção visual sem etiqueta difere do RFID e do UWB</h2>
+<p>Os sistemas de proximidade baseados em etiquetas detetam uma relação entre o equipamento instalado no veículo e uma etiqueta compatível transportada por uma pessoa. A deteção visual de IA funciona a partir da imagem da câmara. Nada precisa de ser emitido ao peão para que a câmara o identifique dentro da zona configurada.</p>
+<p>Essa diferença altera o modelo operacional do dia a dia. Trabalhadores temporários, visitantes e empreiteiros podem ser detetados sem antes receberem um crachá. Não há baterias de etiquetas para carregar ou substituir, nem inventário de vestíveis para distribuir e recolher.</p>
+<p>Isto não torna uma tecnologia universalmente melhor. Um site pode ter razões para usar tags, câmaras ou ambos. A questão prática é que perigos, pessoas e rotas o sistema escolhido deve cobrir. Se um caso de segurança depende de cada pessoa transportar equipamento de trabalho, o controlo de etiquetas passa a fazer parte desse caso de segurança. Se depender da deteção visual, a visualização da câmara, a condição da objetiva e a calibração da zona tornam-se parte do processo.</p>
+</section>
+<section id="deployment">
+<h2>O que envolve um retrofit</h2>
+<p>Um retrofit começa com o movimento que cria a exposição, não com a contagem de câmaras alvo. Uma câmara pode cobrir uma única direção crítica traseira. Podem ser usadas até quatro câmaras quando a avaliação exige cobertura traseira, lateral e dianteira.</p>
+<div class="article-checklist">
+<div><h3>Inspeção de veículos</h3><p>Registe o tipo de camião, acessório, perfil de carga, pontos mortos, pontos de montagem disponíveis e interfaces de alimentação ou controlo.</p></div>
+<div><h3>Observação de rotas</h3><p>Mapeie as linhas de desejos dos peões, passadeiras, portas, curvas de curvas, pontos de inversão e horários em que os padrões de trânsito mudam.</p></div>
+<div><h3>Design de resposta</h3><p>Defina o que o operador vê e ouve, que zona cria cada alerta e se uma saída de paragem é tecnicamente apropriada.</p></div>
+<div><h3>Comissionamento</h3><p>Testar pessoas, posições, rotas e manobras representativas. Operadores de comboios tanto na resposta esperada como nos limites do sistema.</p></div>
+</div>
+<figure class="article-figure article-figure--product">
+<div class="media-frame media-frame--product"><img alt="ITkasta unidade de câmara de deteção de peões com IA para veículos industriais" decoding="async" height="553" loading="lazy" src="/assets/images/device-render.webp" width="700"/></div>
+<figcaption>O hardware das câmaras é selecionado e posicionado em torno do veículo real e do ambiente operacional.</figcaption>
+</figure>
+<p>Se considerarmos a paragem automática, o trabalho vai além da configuração das câmaras. O circuito de controlo do veículo, o comportamento de travagem, o estado de funcionamento pretendido e a resposta segura a falhas exigem uma avaliação de engenharia. A câmara fornece uma saída; O comportamento de segurança completo pertence ao sistema integrado do veículo.</p>
+</section>
+<section id="limits">
+<h2>O que a câmara não substitui</h2>
+<p>A deteção de peões por IA deve estar integrada num sistema de transporte mais amplo no local de trabalho. Não substitui a separação física, os operadores competentes, as regras do local, o desenho da rota, a iluminação adequada, a manutenção dos veículos ou a supervisão.</p>
+<p>A orientação HSE sobre <a href="https://www.hse.gov.uk/workplacetransport/separating.htm">separação de peões e veículos</a> Descreve rotas separadas como o controlo mais eficaz sempre que razoavelmente possível. É <a href="https://www.hse.gov.uk/workplacetransport/about.htm">Visão geral do transporte no local de trabalho</a> Também recomenda mapear os movimentos de veículos e peões, reduzir os pontos de contacto e considerar atividades menos frequentes.</p>
+<p>Esses princípios ajudam a definir o papel certo para uma câmara. É mais valioso quando permanece um ponto cego residual ou interação de tráfego misto após a aplicação de controlos de nível superior. O projeto deve indicar claramente esse limite para que as pessoas não tratem a tecnologia como uma autorização para enfraquecer a gestão do tráfego.</p>
+<aside class="article-callout">
+<h3>Uma hierarquia prática</h3>
+<p>Separe primeiro as pessoas e os veículos. Melhore rotas, passagens de nível, iluminação e regras de operação a seguir. Use a deteção para gerir as interações restantes que não podem ser planeadas.</p>
+</aside>
+</section>
+<section id="pilot">
+<h2>Uma lista de verificação piloto para uma rota de alto risco</h2>
+<p>O piloto mais útil é suficientemente estreito para ser observado corretamente e suficientemente real para mostrar como o sistema se comporta durante o trabalho. Comece com um veículo e uma rota onde o ponto morto ou a interação com peões já seja compreendida.</p>
+<ul class="article-list">
+<li>Descreva o perigo e os controlos existentes antes de instalar a câmara.</li>
+<li>Registar quem pode entrar na área, incluindo visitantes, empreiteiros e pessoal temporário.</li>
+<li>Mapear movimentos normais, marcha-atrás, carregamento, mudanças de turno e tarefas pouco comuns.</li>
+<li>Concordar com o alerta precoce e a resposta em zonas críticas com operadores e pessoal de segurança.</li>
+<li>Posição da câmara de teste e geometria da zona com manobras representativas.</li>
+<li>Verifica se os alertas são notórios, mas não tão frequentes que percam o significado.</li>
+<li>Defina a inspeção rotineira das lentes e o que acontece se o sistema não estiver disponível.</li>
+<li>Revise o feedback do operador e o comportamento observado antes de expandir a instalação.</li>
+</ul>
+<p>O critério de sucesso deve ser a clareza operacional: as pessoas certas compreendem o que o sistema vê, o que cada alerta significa e quais os riscos que permanecem fora do seu âmbito.</p>
+</section>
+<section aria-labelledby="sources-title">
+<h2 id="sources-title">Fontes e orientações adicionais</h2>
+<ul class="article-source-list">
+<li><a href="https://www.hse.gov.uk/workplacetransport/separating.htm">HSE: Separação de peões e veículos</a></li>
+<li><a href="https://www.hse.gov.uk/workplacetransport/about.htm">HSE: Introdução à segurança nos transportes no local de trabalho</a></li>
+<li><a href="https://www.hse.gov.uk/engineering/vehicles.htm">HSE: Veículos em locais de trabalho de engenharia</a></li>
+</ul>
+</section>
+</div>
+</div>
+<section class="section section--compact">
+<div class="container final-panel">
+<div><p class="overline">Discuta o seu percurso</p><h2 class="section-title">Transforme a lista de verificação do piloto num plano específico para o local</h2><p class="section-copy">Diga-nos o tipo de veículo, o ponto morto e o padrão de trânsito. Vamos usar esse contexto para uma discussão técnica focada.</p></div>
+<div class="final-panel__aside"><a class="button button--primary" href="/pt/#contact">Descreve o teu caso de uso</a></div>
+</div>
+</section>
+</article>
+</main>
+<footer class="site-footer">
+<div class="container site-footer__inner">
+<div><a class="wordmark" href="/pt/">ITkasta</a><p>Sistemas de deteção de peões e prevenção de colisões por IA para empilhadores e veículos industriais.</p><a class="footer-email" href="/pt/#contact">Envie um pedido de informação</a></div>
+<div class="site-footer__nav">
+<nav aria-label="Navegação por rodapé" class="footer-links"><a href="/pt/">Produto</a><a href="/pt/#system">Como funciona</a><a aria-current="page" href="/pt/insights/">Guias</a><a href="/pt/privacy/">Privacidade</a></nav>
+<ul aria-label="Idioma" class="lang-switch lang-switch--footer"><li><a href="/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="en" lang="en">EN</a></li><li><a href="/de/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="de" lang="de">DE</a></li><li><a href="/fr/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="fr" lang="fr">FR</a></li><li><a href="/es/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="es" lang="es">ES</a></li><li><a href="/it/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="it" lang="it">IT</a></li><li><a href="/pl/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="pl" lang="pl">PL</a></li><li><a href="/nl/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="nl" lang="nl">NL</a></li><li><a aria-current="page" href="/pt/insights/how-ai-pedestrian-detection-cameras-work/" hreflang="pt" lang="pt">PT</a></li></ul>
+<p class="copyright">© 2026 ITkasta</p>
+</div>
+</div>
+</footer>
+</body>
+</html>
