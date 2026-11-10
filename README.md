@@ -85,3 +85,13 @@ The first guide is available in all eight locales at `/insights/how-ai-pedestria
 All eight locale forms post to Formspree form `xyeypeab`. The forms work without JavaScript; `assets/site.js` adds inline loading, success and error states when JavaScript is available. The endpoint is public configuration, while recipient addresses and submissions remain in the Formspree account.
 
 Before promoting the site, set Formspree's **Restrict to Domain** option to `itkasta.com` and send one manual test enquiry to confirm the configured recipient receives it.
+
+## Homepage regression checks
+
+Run the zero-dependency checks with Node.js:
+
+```bash
+node --test tests/homepage-seo.test.mjs
+```
+
+They cover the approved English SEO copy, metadata and JSON-LD consistency, configuration-section order, the five retained Deployment cards, the trial-installation contact link, the Formspree field contract and local links. Use the local preview for responsive visual checks; these tests do not send enquiries or verify email delivery.
