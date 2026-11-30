@@ -69,7 +69,7 @@ After `https://itkasta.com/` is live:
 ## International SEO
 
 - Canonical and reciprocal `hreflang` links are declared on every locale page.
-- `sitemap.xml` lists all 32 localized URLs and their reciprocal alternates.
+- `sitemap.xml` lists all 40 localized URLs and their reciprocal alternates.
 - Each locale includes localized WebPage, Service, VideoObject and FAQPage structured data under the shared ITkasta organization.
 - Language switches appear in the desktop header, mobile menu and footer.
 - Product, privacy, Insights and article pages use the same locale-prefixed URL structure.
@@ -78,7 +78,7 @@ After `https://itkasta.com/` is live:
 
 English articles live under `/insights/<slug>/`; localized equivalents use `/<locale>/insights/<slug>/`. Each article includes a canonical URL, Article or BlogPosting JSON-LD, a visible publication date, descriptive media, internal links and source links for factual safety guidance. Add every published URL to each localized Insights index and `sitemap.xml`, then verify it locally before pushing.
 
-The first guide is available in all eight locales at `/insights/how-ai-pedestrian-detection-cameras-work/` and the corresponding locale-prefixed routes.
+Both guides are available in all eight locales. The English routes are `/insights/how-ai-pedestrian-detection-cameras-work/` and `/insights/prevent-forklift-pedestrian-collisions/`.
 
 ## Lead form
 
