@@ -1264,8 +1264,13 @@ summary {
 }
 
 .article-body {
+  min-width: 0;
   max-width: 72ch;
   color: var(--text-secondary);
+}
+
+.article-body .compare-table tr > :nth-child(3) {
+  border-left: 0;
 }
 
 .article-body section + section,
